@@ -12,7 +12,7 @@ Here is my text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+![image](https://github.com/MadnaSwiane/tw-samples/blob/main/download%20(1).jpg)
 
 ## Heading 2
 
